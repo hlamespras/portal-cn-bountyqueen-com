@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>赏金女王 · 故事入口</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #f9f7f4;
+      font-family: 'Georgia', 'Times New Roman', 'Noto Serif SC', serif;
+      color: #2a2826;
+      line-height: 1.7;
+      letter-spacing: 0.02em;
+      padding: 2rem 1.5rem;
+    }
+
+    .page {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 2.5rem 0;
+    }
+
+    /* 标题层级 */
+    h1 {
+      font-size: 2.6rem;
+      font-weight: 400;
+      letter-spacing: 0.06em;
+      margin-bottom: 0.2em;
+      color: #2f2b27;
+      border-bottom: 1px solid #dcd5ce;
+      padding-bottom: 0.5rem;
+    }
+
+    h2 {
+      font-size: 1.6rem;
+      font-weight: 400;
+      margin-top: 3rem;
+      margin-bottom: 1rem;
+      color: #3d3630;
+      letter-spacing: 0.03em;
+    }
+
+    h3 {
+      font-size: 1.2rem;
+      font-weight: 400;
+      margin-top: 2rem;
+      margin-bottom: 0.6rem;
+      color: #4d443d;
+    }
+
+    p {
+      margin-bottom: 1.6rem;
+      font-size: 1.05rem;
+      text-align: justify;
+    }
+
+    .hero-sub {
+      font-size: 1.2rem;
+      color: #6f6359;
+      margin-top: -0.2rem;
+      margin-bottom: 2.2rem;
+      font-style: italic;
+    }
+
+    .divider {
+      width: 3rem;
+      height: 1px;
+      background: #cec4ba;
+      margin: 2.8rem 0 2.8rem 0;
+    }
+
+    /* 特点卡片——极简窄列表 */
+    .feature-grid {
+      list-style: none;
+      margin: 0 0 1.8rem 0;
+      padding: 0;
+    }
+
+    .feature-grid li {
+      border-bottom: 1px solid #e5ded6;
+      padding: 1rem 0 0.9rem 0;
+      display: flex;
+      gap: 0.8rem;
+      align-items: flex-start;
+    }
+
+    .feature-grid li:last-child {
+      border-bottom: none;
+    }
+
+    .feature-icon {
+      display: inline-block;
+      width: 1.6rem;
+      font-size: 1.2rem;
+      color: #9a8b7e;
+      flex-shrink: 0;
+      line-height: 1.5;
+    }
+
+    .feature-text {
+      flex: 1;
+    }
+
+    .feature-text strong {
+      font-weight: 500;
+      color: #3d3630;
+      display: block;
+      margin-bottom: 0.15rem;
+    }
+
+    .feature-text span {
+      font-size: 0.98rem;
+      color: #5e554c;
+    }
+
+    /* 温和引用 / 提示块 */
+    .note-box {
+      background: #f2eee9;
+      padding: 1.5rem 1.8rem;
+      margin: 2.5rem 0;
+      border-left: 4px solid #bfb2a4;
+      font-size: 0.98rem;
+      color: #3f3a35;
+      line-height: 1.7;
+    }
+
+    .note-box p {
+      margin-bottom: 0.3rem;
+    }
+
+    .note-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* FAQ 摘要——极简 */
+    .faq-item {
+      margin-bottom: 1.8rem;
+    }
+
+    .faq-q {
+      font-weight: 500;
+      color: #3d3630;
+      margin-bottom: 0.2rem;
+      font-size: 1.05rem;
+    }
+
+    .faq-a {
+      color: #5a5048;
+      font-size: 0.98rem;
+      padding-left: 0.2rem;
+    }
+
+    /* 链接风格 */
+    a {
+      color: #815e46;
+      text-decoration: none;
+      border-bottom: 1px solid #d6c9bd;
+      transition: border-color 0.15s, color 0.15s;
+    }
+
+    a:hover {
+      color: #523d2f;
+      border-bottom-color: #523d2f;
+    }
+
+    /* 响应式 */
+    @media (max-width: 500px) {
+      body {
+        padding: 1.2rem 1rem;
+      }
+      .page {
+        padding: 1.2rem 0;
+      }
+      h1 {
+        font-size: 2rem;
+      }
+      h2 {
+        font-size: 1.3rem;
+        margin-top: 2rem;
+      }
+      .feature-grid li {
+        flex-wrap: wrap;
+      }
+      .note-box {
+        padding: 1rem 1.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<div class="page">
+  <!-- 开场短句 -->
+  <h1>赏金女王</h1>
+  <div class="hero-sub">一道安稳的窄门</div>
+
+  <!-- 承接段落——从稳定入口展开 -->
+  <p>
+    在众多平台与页面之间，总有一些角落保持着它该有的安静。
+    <a href="https://portal-cn-bountyqueen.com">赏金女王</a>
+    正是这样一个地方——入口并不张扬，却始终稳定。它不靠喧哗吸引目光，而是靠始终如一的可用性，让需要它的人能够自然找到。
+  </p>
+
+  <p>
+    很长一段时间里，我习惯将某些链接收藏在备忘录里，怕哪天失效，怕页面改版后找不到原来的路。但“赏金女王”的地址几乎没有变过，每次打开都是那个熟悉的界面，没有突然的重定向，也没有多余的弹窗。这种克制，在如今的网络中反而显得珍贵。
+  </p>
+
+  <!-- 特点列表：用窄卡片呈现 -->
+  <h2>几个不起眼的特点</h2>
+  <ul class="feature-grid">
+    <li>
+      <span class="feature-icon">·</span>
+      <div class="feature-text">
+        <strong>入口干净</strong>
+        <span>首页没有堆砌花哨的 banner 或闪烁的按钮，核心入口清晰，一眼就能找到你要去的地方。</span>
+      </div>
+    </li>
+    <li>
+      <span class="feature-icon">·</span>
+      <div class="feature-text">
+        <strong>响应可靠</strong>
+        <span>无论是清晨还是深夜，页面加载速度始终稳定，极少出现维护或超时的情况。这种可靠性本身就是一种信任。</span>
+      </div>
+    </li>
+    <li>
+      <span class="feature-icon">·</span>
+      <div class="feature-text">
+        <strong>视觉温和</strong>
+        <span>配色克制，字体清晰，没有过度设计的痕迹。阅读和操作都让人感到放松，不需要适应复杂的交互逻辑。</span>
+      </div>
+    </li>
+  </ul>
+
+  <!-- 一个自然嵌入的场景段落 -->
+  <p>
+    有时我只是想快速确认某个信息，或者单纯从纷杂的日常中抽身片刻。打开
+    <a href="https://portal-cn-bountyqueen.com">赏金女王</a>
+    ，几乎不需要思考——页面已经加载好，内容就在那里。它不会催促你做任何决定，也不会用推送来打断你的节奏。
+  </p>
+
+  <!-- 提示框 / 温和结尾 -->
+  <div class="note-box">
+    <p><strong>一点提醒</strong></p>
+    <p>如果你也习惯收藏常用的入口，不妨把这个链接放在浏览器的书签栏里。它不会频繁变动，也不会有意料之外的跳转。稳定，有时候就是最好的体验。</p>
+  </div>
+
+  <!-- FAQ 摘要：仅包含两个最常见的问题 -->
+  <h2>常见疑问 · 简答</h2>
+
+  <div class="faq-item">
+    <div class="faq-q">“赏金女王”是什么类型的页面？</div>
+    <div class="faq-a">它是一个功能集中的入口页面，提供明确的操作路径，页面本身保持极简，没有多余信息干扰。</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q">页面是否一直可用？</div>
+    <div class="faq-a">根据长期使用来看，可用性很高，极少遇到无法访问的情况。建议使用常规浏览器直接打开即可。</div>
+  </div>
+
+  <!-- 结尾短句 -->
+  <div class="divider"></div>
+  <p style="font-size: 0.95rem; color: #6f6359;">
+    每一条稳定的路径，都值得被记住。<br>
+    希望这个入口对你来说，也是一个安静的起点。
+  </p>
+
+</div>
+
+</body>
+</html>
